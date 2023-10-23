@@ -17,9 +17,13 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |11|Machine should be made up of?|Stainless steel|
 |12|What other features are expected?|It should be user friendly and easily transportable|yes|
 |13|Filling range of bottles in machine?|10ml-1000ml||yes|
-
-
-
+## 1.2 Basic Survey and Requirement
+|SI.NO|Observation from surveys|Requirements|
+|-----|------------------------|------------|
+|1|Budget Requirement|Machine should be done within 3000|
+|2|Battery efficiency|It should work 12 hours per day continuously|
+|3|Environmental friendly|Stainless steel|
+|4|Weight of the machine|Easy to carry and transportable 
 
 
 
