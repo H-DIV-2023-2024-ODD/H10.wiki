@@ -52,7 +52,9 @@ and work continuously 12 hours per day.Color should be black and should valid fo
 |1|Fill the bottles|
 |2|Detect the bottle etc..|
 |3|Indicate the process has been completed to the users|
-
+### Problem Definition 1.3
+The project aim to design,manufacture,automatic filling machine that is portable and as well as less weighted,and it should be in black colour.
+Machine should work atleast 10 hours per day and detect the bottles and fill the liquid. After complection of the process indicate the users.
 
 
 
