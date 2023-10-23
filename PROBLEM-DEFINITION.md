@@ -43,7 +43,9 @@ The project aim to design,manufacture automatic filling machine that is portable
 |4|Machine color should be black|
 |5|Machine should work 12 hours continuously|
 |6|Dimensions of the machine should be 1.5ft*1.5ft*1.5ft|
-
+### Problem Definition version 1.2
+The project aim to design,manufacture automatic filling machine that is portable and as well as less weighted ,and size should be 1.5ft*1.5ft*1.5ft
+and work continuously 12 hours per day.Color should be black and should valid for 5 years .
 
 
 
