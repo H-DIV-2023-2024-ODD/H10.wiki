@@ -9,14 +9,15 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |3|What should be the size of machine?|Dimensions: 1.5ft*1.5ft*1.5ft|||yes|
 |4|What should be the maximum weight of machine?|Less than 4kg|||yes|
 |5|What is the speed of the machine?|10-20 bottles per minute|||yes|
-|6|How much machine can cost?|Try to make it within 3000|||Yes|
+|6|How much machine can cost?|3000|||Yes|
 |7|What should be the color of the machine?|Black|||yes|
 |8|Should the machine be labour dependent?|No||yes|
 |9|What is the validity of the machine?|5years|||yes|
 |10|What is the battery life of machine?|12hours per day|||yes|
-|11|Machine should be made up of?|Stainless steel|
+|11|What are the materials used in machine?|Plastic,silicon,cardboard|||yes|
 |12|What other features are expected?|It should be user friendly and easily transportable|yes|
 |13|Filling range of bottles in machine?|10ml-1000ml||yes|
+|14|Can the capping speed be adjusted?|yes||yes|
 ## 1.2 Basic Survey and Requirement
 |SI.NO|Observation from surveys|Requirements|
 |-----|------------------------|------------|
