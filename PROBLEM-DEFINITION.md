@@ -2,3 +2,18 @@
 A Belagavi based manufacturing industry requires an Automatic Filling Machine to address challenges related to accuracy and labour costs offering precise filling while reducing labour dependency and maintaining hygiene standards.
 
 ## 1.1 Question And Answer
+|SI.NO|Questions|Answers|Objective|Function|Contriant|
+|-----|---------|-------|---------|--------|---------|
+|1|What type of machine do you require?|Automatic Filling Machine|Yes|
+|2|Machine should be fixed or portable?|Machine should be portable|yes|
+|3|What should be the size of machine?|Dimensions: 1.5ft*1.5ft*1.5ft|||yes|
+|4|What should be the maximum weight of machine?|Less than 4kg|||yes|
+|5|What is the speed of the machine?|10-20 bottles per minute|||yes|
+|6|How much machine can cost?|Try to make it within 10000|||Yes|
+|7|What should be the color of the machine?|Black|||yes|
+|8|Should the machine be labour dependent?|No||yes|
+|9|What is the validity of the machine?|5years|||yes|
+|10|What is the battery life of machine?|12hours per day|||yes|
+|11|Machine should be made up of?|Stainless steel|
+|12|What other features are expected?|It should be user friendly and easily transportable|yes|
+|13|Filling range of bottles in machine?|10ml-1000ml||yes|
