@@ -34,6 +34,15 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |4|Machine should be user friendly.|
 ### Problem Definition version 1.1
 The project aim to design,manufacture automatic filling machine that is portable,user friendly and easy to use.
+## 1.4 Identify Constraints
+|SI.NO|Constraints|
+|-----|-----------|
+|1|Machine should be less weighted|
+|2|Machine should fill atleast 1 bottle per minute|
+|3|Machine validity is 5 years|
+|4|Machine color should be black|
+|5|Machine should work 12 hours continuously|
+|6|Dimensions of the machine should be 1.5ft*1.5ft*1.5ft|
 
 
 
