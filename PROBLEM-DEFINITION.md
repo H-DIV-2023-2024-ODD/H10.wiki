@@ -46,6 +46,12 @@ The project aim to design,manufacture automatic filling machine that is portable
 ### Problem Definition version 1.2
 The project aim to design,manufacture automatic filling machine that is portable and as well as less weighted ,and size should be 1.5ft*1.5ft*1.5ft
 and work continuously 12 hours per day.Color should be black and should valid for 5 years .
+## 1.5 Establish Functions
+|SI.NO|Functions|
+|-----|---------|
+|1|Fill the bottles|
+|2|Detect the bottle etc..|
+|3|Indicate the process has been completed to the users|
 
 
 
