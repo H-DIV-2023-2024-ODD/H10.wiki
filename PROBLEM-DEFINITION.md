@@ -32,6 +32,8 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |2|Machine should be portable.|
 |3|Reduce labour costs.|
 |4|Machine should be user friendly.|
+### Problem Definition version 1.1
+The project aim to design,manufacture automatic filling machine that is portable,user friendly and easy to use.
 
 
 
