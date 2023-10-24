@@ -5,5 +5,7 @@ Welcome to Group 10
                Aditya Aski,
                Pallavi Bhat,
                Sarika Ghodgeri.
-##  Mentor; Prof. Niranjan Muchandi
-##  Project; Automatic Filling Machine.
+##  Mentor;
+               Prof. Niranjan Muchandi
+##  Project;  
+               Automatic Filling Machine.
