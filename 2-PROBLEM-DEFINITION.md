@@ -2,7 +2,7 @@
 A Belagavi based manufacturing industry requires an Automatic Filling Machine to address challenges related to accuracy and labour costs offering precise filling while reducing labour dependency and maintaining hygiene standards.
 
 ## 1.1 Question And Answer
-|SI.NO|Questions|Answers|Objective|Function|Contriant|
+|SI.NO|Questions|Answers|Objective|Function|Contraint|
 |-----|---------|-------|---------|--------|---------|
 |1|What type of machine do you require?|Automatic Filling Machine|Yes|
 |2|Machine should be fixed or portable?|Machine should be portable|yes|
