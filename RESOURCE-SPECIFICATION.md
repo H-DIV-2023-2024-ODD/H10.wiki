@@ -1,16 +1,16 @@
-1. 
+
 # -TORQUE CALCULATIONS
 
 
 ## MOTOR1
 KNOWNS
 * Weight=Mass (gravity is neglected)
-density of rubber= 1.1 g/cm3
-density of metal=1.2 g/cm3
+*density of rubber= 1.1 g/cm3
+*density of metal=1.2 g/cm3
 
 * Length of conveyer belt(l)=60cm
-breadth of conveyer belt(b)=0.2cm
-height of the conveyer belt(h)=9cm
+*breadth of conveyer belt(b)=0.2cm
+*height of the conveyer belt(h)=9cm
 
 * weight of the conveyer belt
 volume=l * b * h
