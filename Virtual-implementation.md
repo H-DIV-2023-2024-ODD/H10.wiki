@@ -1,1 +1,7 @@
 3D IMPLEMENTATION OF SELECTED DESIGN 
+
+
+
+
+![WhatsApp Image 2023-12-01 at 13 42 53_e9195804](https://github.com/H-DIV-2023-2024-ODD/H10/assets/146982047/793a9d6f-c530-4b12-987b-c90f1b1d58da)
+ 
