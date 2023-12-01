@@ -57,3 +57,12 @@ KNOWNS
 * force = co efficient of friction * mass * gravity
 * =0.2 * 0.3488 * 9.8
 * =.682 N
+
+# TORQUE CALCULATIONS
+
+* The torque of the motor 1 is
+* torque=force *displacement * factor of safety
+*=.682 *0.015 *1.5
+*= 0.01534 Nm
+*=0.01534 /9.8 *100
+*torque=0.1565 kg-cm
