@@ -44,25 +44,25 @@ KNOWNS
 
 
 ***
-*(ASSUMING THE CONTAINERS HAVE A FILLING CAPACITY OF 60 grams AND WEIGHT OF CONTAINERS IS NEGLIGIBLE).
+*(ASSUMING THE CONTAINERS HAVE A FILLING CAPACITY OF 200 grams AND WEIGHT OF CONTAINERS IS NEGLIGIBLE).
 
 
 ***
 
 * Total weight=weight of the conveyer belt + weight of the 2 shaft + container weight
-= 118.8 + 170 +60 
-* total weight= 348.8g
+= 118.8 + 170 + 250
+* total weight= 538.8g
 
 * Total force on the motor
 * force = co efficient of friction * mass * gravity
-* =0.2 * 0.3488 * 9.8
-* =.682 N
+* =0.2 * 0.538 * 9.8
+* =1.05448 N
 
 # TORQUE CALCULATIONS
 
 * The torque of the motor 1 is
 * torque=force *displacement * factor of safety
-*=.682 *0.015 *1.5
-*= 0.01534 Nm
-*=0.01534 /9.8 *100
-*torque=0.1565 kg-cm
+*=1.05448 *0.015 *1.5
+*= 0.02372 Nm
+*=0.02372 /9.8 *100
+*torque=0.2421 kg-cm
