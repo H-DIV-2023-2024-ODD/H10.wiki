@@ -22,3 +22,12 @@ Assign weights to objectives
 |Score(-)|||4|8|22|
 |Total|||47|43|9|
 
+### Justification for score given
+|design no|objectives|score allocated|justification for the score|
+|---------|----------|---------------|---------------------------|
+|1|Safety|7.5|Safe and user friendly to user|
+||Ease to use |7|Design is simple and has user friendly|
+||portability|8|Easily transportable due to wheels|
+||cost|8|is cost effective due to simple design|
+||aesthetics|7|due to its simple design|
+||safety|9|ensures safety to use|
