@@ -3,6 +3,8 @@
 
 
 ## MOTOR1
+
+
 KNOWNS
 * Weight=Mass (gravity is neglected)
 *density of rubber= 1.1 g/cm3
@@ -25,15 +27,15 @@ KNOWNS
 ***
 
 * weight of the shafts
-radius of the shaft=1.5 cm
-height of the shaft=10 cm
+*radius of the shaft=1.5 cm
+*height of the shaft=10 cm
 
 * volume=3.142 * r^2 * h
-=3.142 *1.5 *1.5 *10
+*=3.142 *1.5 *1.5 *10
 *volume=70.7g
 
 * for 1 shaft weight is 84.8g
-for 2 shaft
-weight=2 *84.8
-weight =170g(approx.)
+*for 2 shaft
+*weight=2 *84.8
+*weight =170g(approx.)
 
