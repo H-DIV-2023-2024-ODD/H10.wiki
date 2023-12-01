@@ -41,3 +41,8 @@ Assign weights to objectives
 ||portability|9|easily transportable and compact|
 ||cost|5|relatively expensive due to its control|
 ||aesthetics|8.5|due to its expensive parts|
+|4|Safety|8|safe due to its systematic design|
+||Ease to use |8|easy to use due to it simplified features|
+||portability|5|it consumes large area and is relatively difficult for transportation|
+||cost|5|expensive due to requirement of many equipments|
+||aesthetics|7.5|due to its decent design|
