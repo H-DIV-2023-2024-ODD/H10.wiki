@@ -16,6 +16,9 @@ KNOWNS
 
 * weight of the conveyer belt
 *volume=l * b * h
+
+***
+
  =60 *0.2 *9
 *volume =108 cm3
 
@@ -39,3 +42,6 @@ KNOWNS
 *weight=2 *84.8
 *weight =170g(approx.)
 
+
+***
+*(ASSUMING THE CONTAINERS HAVE A FILLING CAPACITY OF 60 grams AND WEIGHT OF CONTAINERS IS NEGLIGIBLE).
