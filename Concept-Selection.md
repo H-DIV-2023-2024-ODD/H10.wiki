@@ -36,3 +36,8 @@ Assign weights to objectives
 ||cost|7|cost is well justified due to its advanced features|
 ||aesthetics|8|attracts consumers due to unique design|
 ||safety|9|safe due to its orgganised control circuit|
+|3|Safety|8.5|safe due to its organised control circuit|
+||Ease to use |8.5|easy to use due to user friendly interface|
+||portability|9|easily transportable and compact|
+||cost|5|relatively expensive due to its control|
+||aesthetics|8.5|due to its expensive parts|
