@@ -30,4 +30,9 @@ Assign weights to objectives
 ||portability|8|Easily transportable due to wheels|
 ||cost|8|is cost effective due to simple design|
 ||aesthetics|7|due to its simple design|
-||safety|9|ensures safety to use|
+|2|Safety|9|Ensure safety to user|
+||Ease to use |8.5|Easy to use as it has user friendly interface|
+||portability|8.5|requires less maintainance but contains a large tank|
+||cost|7|cost is well justified due to its advanced features|
+||aesthetics|8|attracts consumers due to unique design|
+||safety|9|safe due to its orgganised control circuit|
