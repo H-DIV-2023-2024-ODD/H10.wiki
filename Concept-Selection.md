@@ -16,6 +16,9 @@ Assign weights to objectives
 |Safety|9|Datum|++|++|++|
 |Ease to use|8|Datum|++|++|+|
 |Portability|7|Datum|+|+|--|
+
+
+|
 |Use of standard parts|5|Datum|++|++|+|
 |Cost|4|Datum|-|--|--|
 |Score(+)|||51|51|31|
