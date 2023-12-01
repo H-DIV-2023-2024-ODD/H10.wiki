@@ -45,3 +45,15 @@ KNOWNS
 
 ***
 *(ASSUMING THE CONTAINERS HAVE A FILLING CAPACITY OF 60 grams AND WEIGHT OF CONTAINERS IS NEGLIGIBLE).
+
+
+***
+
+* Total weight=weight of the conveyer belt + weight of the 2 shaft + container weight
+= 118.8 + 170 +60 
+* total weight= 348.8g
+
+* Total force on the motor
+* force = co efficient of friction * mass * gravity
+* =0.2 * 0.3488 * 9.8
+* =.682 N
