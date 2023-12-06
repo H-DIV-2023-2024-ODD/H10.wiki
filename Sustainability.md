@@ -1,4 +1,7 @@
 EMBODIED ENERGY CALCULATIONS
 
-Sl.no| Consumables | Length(m) | Width(m) | Thickness(m) | Volume(m^3) | Weight(kg) | Qty | Total | Total weight(kg) | Unit embodied energy MJ/m^3
-                                                                                            volume(m^3)
+
+Sl.NO | Consumables | Length(m) | Width(m) | Thickness(m) | Volume(m3) | Weight(kg) | Quantity | Total Volume(m3) | Total weight(kg) | Unit embodied energy MJ/m3 | Unit embodied energy MJ/KG | Total embodied energy MJ
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+
+
