@@ -13,8 +13,7 @@ By Pallavi Bhat
 
 CONCEPT - 2
 By Aditya Aski 
-
-"C:\Users\PALLAVI\OneDrive\Documents\aditya.jpg"
+"C:\Users\PALLAVI\OneDrive\Documents\WhatsApp Image 2024-01-03 at 08.30.07_86614325.jpg"
 
 
 
@@ -39,7 +38,7 @@ By Vaibhav Deopa
 
 
 
-"C:\Users\PALLAVI\OneDrive\Documents\vaibhav.jpg"
+"C:\Users\PALLAVI\OneDrive\Documents\WhatsApp Image 2024-01-03 at 07.30.42_ebbfb9a3.jpg"
 
 
 
