@@ -14,8 +14,8 @@ By Pallavi Bhat
 CONCEPT - 2
 By Aditya Aski 
 
+"C:\Users\PALLAVI\OneDrive\Documents\aditya.jpg"
 
-![WhatsApp Image 2023-12-01 at 13 04 30_47d4342d](https://github.com/H-DIV-2023-2024-ODD/H10/assets/146982047/2c7a092f-edad-4373-9ec4-2bd5abc61bdf)
 
 
 
@@ -39,7 +39,7 @@ By Vaibhav Deopa
 
 
 
-![WhatsApp Image 2023-12-01 at 13 03 11_97a3def4](https://github.com/H-DIV-2023-2024-ODD/H10/assets/146982047/f96b3e0e-8dd4-4c61-9b91-631d57616037)
+"C:\Users\PALLAVI\OneDrive\Documents\vaibhav.jpg"
 
 
 
