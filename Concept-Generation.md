@@ -13,7 +13,8 @@ By Pallavi Bhat
 
 CONCEPT - 2
 By Aditya Aski 
-"C:\Users\PALLAVI\OneDrive\Documents\WhatsApp Image 2024-01-03 at 08.30.07_86614325.jpg"
+![WhatsApp Image 2024-01-03 at 08 36 48_8580ef3e](https://github.com/H-DIV-2023-2024-ODD/H10/assets/145765178/86717ac1-7bad-4924-b23b-af74afa46d25)
+
 
 
 
