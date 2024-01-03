@@ -1,5 +1,6 @@
 # 5.1 Reference
-![image](https://github.com/H-DIV-2023-2024-ODD/H10/assets/145765178/5eb866ed-18bc-4694-8562-9a0e423daf94)
+![WhatsApp Image 2024-01-03 at 08 36 48_8580ef3e](https://github.com/H-DIV-2023-2024-ODD/H10/assets/145765178/007cfee7-14a7-4c6c-8c4e-8061098fbba1)
+
 
 ## 5.2 Design Objectives With Weightage
 Assign weights to objectives
