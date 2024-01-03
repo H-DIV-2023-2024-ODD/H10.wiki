@@ -9,30 +9,35 @@ KNOWNS
 * Weight=Mass (gravity is neglected)
 *density of rubber= 1.1 g/cm3
 *density of metal=1.2 g/cm3
+*density of plastic=1.030g/cm3
 
 
 
 
 ***
+*weight of pinion
+*radius of pinion=2 cm
 
- =60 *0.2 *9
-*volume =108 cm3
+*volume= 3.141 * 2*2 *1.3
+*volume=16.332 cm3
 
-* weight=volume * density of plastic
-=108 *1.1
-*weight=118.8 g
-
+* weight=16.332*1.030 g
+*weight=16.82 g
 
 ***
 
 * weight of the rack
-*length of rack=  cm
-*height of rack=  cm
-*width of rack=  cm
+*length of rack= 21 cm
+*height of rack= 1.3 cm
+*width of rack= 1.2 cm
 
-* volume=3.142 * r^2 * h
-*=3.142 *1.5 *1.5 *10
-*volume=70.7g
+* volume=21 * 1.3 * 1.2
+* volume=32.76 g
+*weight of rack=32.76*1.030
+weight=32.7428 g
+
+
+
 
 * for 1 shaft weight is 84.8g
 *for 2 shaft
