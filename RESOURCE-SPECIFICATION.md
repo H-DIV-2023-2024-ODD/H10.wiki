@@ -10,12 +10,8 @@ KNOWNS
 *density of rubber= 1.1 g/cm3
 *density of metal=1.2 g/cm3
 
-* Length of conveyer belt(l)=60cm
-*breadth of conveyer belt(b)=0.2cm
-*height of the conveyer belt(h)=9cm
 
-* weight of the conveyer belt
-*volume=l * b * h
+
 
 ***
 
@@ -29,9 +25,10 @@ KNOWNS
 
 ***
 
-* weight of the shafts
-*radius of the shaft=1.5 cm
-*height of the shaft=10 cm
+* weight of the rack
+*length of rack=  cm
+*height of rack=  cm
+*width of rack=  cm
 
 * volume=3.142 * r^2 * h
 *=3.142 *1.5 *1.5 *10
@@ -49,7 +46,7 @@ KNOWNS
 
 ***
 
-* Total weight=weight of the conveyer belt + weight of the 2 shaft + container weight
+* Total weight=weight of the containers + weight of the pinion + weight of rack
 = 118.8 + 170 + 250
 * total weight= 538.8g
 
