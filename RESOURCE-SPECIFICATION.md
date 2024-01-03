@@ -15,34 +15,32 @@ KNOWNS
 
 
 ***
-*weight of pinion
-*radius of pinion=2 cm
+* weight of pinion
+* radius of pinion=2 cm
 
-*volume= 3.141 * 2*2 *1.3
-*volume=16.332 cm3
+* volume= 3.141 * 2*2 *1.3
+* volume=16.332 cm3
 
 * weight=16.332*1.030 g
-*weight=16.82 g
+* weight=16.82 g
 
 ***
 
 * weight of the rack
-*length of rack= 21 cm
-*height of rack= 1.3 cm
-*width of rack= 1.2 cm
+* length of rack= 21 cm
+* height of rack= 1.3 cm
+* width of rack= 1.2 cm
 
 * volume=21 * 1.3 * 1.2
 * volume=32.76 g
-*weight of rack=32.76*1.030
-weight=32.7428 g
+* weight of rack=32.76*1.030
+* weight=32.7428 g
+
+***
 
 
 
 
-* for 1 shaft weight is 84.8g
-*for 2 shaft
-*weight=2 *84.8
-*weight =170g(approx.)
 
 
 ***
