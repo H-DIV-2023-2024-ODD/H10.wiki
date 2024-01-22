@@ -4,7 +4,7 @@ Welcome to Group 10
                Vaibhav Deopa,
                Aditya Aski,
                Pallavi Bhat,
-               Sarika Ghodgeri.
+               Sarika Ghodageri.
 ##  Mentor;
                Prof. Niranjan Muchandi
 ##  Project;  
